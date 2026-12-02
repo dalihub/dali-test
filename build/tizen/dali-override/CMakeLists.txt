@@ -3,6 +3,7 @@ SET(DALI_OVERRIDE_SRC_DIR ${ROOT_SRC_DIR}/dali-override)
 # Source files
 SET(SRCS
 ${DALI_OVERRIDE_SRC_DIR}/animation-override.cpp
+${DALI_OVERRIDE_SRC_DIR}/random-override.cpp
 ${DALI_OVERRIDE_SRC_DIR}/system-library-override.cpp
 )
 
